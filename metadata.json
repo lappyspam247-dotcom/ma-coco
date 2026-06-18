@@ -1,0 +1,6 @@
+{
+  "name": "MA Thick Shakes",
+  "description": "A premium, visually stunning, modern brand website for MA Thick Shakes, showcasing rich dessert beverages, interactive menus, and animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
